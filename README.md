@@ -701,3 +701,5 @@ Year: 2026
 **Made with ❤️ for the security research community**
 
 *Last Updated: August 16, 2026*
+
+![Views](https://dynamic-repo-badges.vercel.app/svg/count/7/Repository%20Views/antox)
